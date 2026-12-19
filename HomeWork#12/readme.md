@@ -31,7 +31,9 @@
 
 Бот передає ШІ короткий прогноз, а той пише три речі: практичну пораду саме під цю погоду, побажання з компліментом і жартівливе передбачення. Випадкова тема робить тексти різними.
 
-Бот працює з будь-яким OpenAI-сумісним API, наприклад Google Gemini або Kilo. Якщо ШІ не відповів, людина однаково отримує прогноз.
+ШІ підключено через [Kilo](https://kilo.ai): сервіс сам обирає доступну безкоштовну модель (`kilo-auto/free`), тому відповіді бота нічого не коштують. Ключ Kilo зберігається у змінних середовища Vercel.
+
+Якщо ШІ не відповів, людина однаково отримує прогноз.
 
 Код: [`api/telegram-webhook.js`](https://github.com/pallich-eng/AI-Skills-Practice-181226-Telegrambot/blob/main/api/telegram-webhook.js), [`server/weather.js`](https://github.com/pallich-eng/AI-Skills-Practice-181226-Telegrambot/blob/main/server/weather.js), [`server/ai.js`](https://github.com/pallich-eng/AI-Skills-Practice-181226-Telegrambot/blob/main/server/ai.js)
 
